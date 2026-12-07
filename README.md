@@ -13,6 +13,8 @@ Built as a single `index.html`. No frameworks, no build step, no dependencies. O
 - Streaks and stats saved in the browser
 - Emoji share grid
 
+Live at https://karls.design/vancity-wordle
+
 ## Run it
 
 Open `index.html` in any browser. Or serve it:
